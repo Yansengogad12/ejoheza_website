@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ejo Heza Ltd. offers solar panel installation, maintenance, and energy consulting across Rwanda. Clean energy for every home and business.">
+  <meta name="keywords" content="solar energy Rwanda, solar panels Kigali, renewable energy, solar installation, Ejo Heza, clean energy Rwanda, solar maintenance">
+  <title>Ejo Heza Ltd. – Solar Energy Solutions Rwanda</title>
+
+  <!--
+    DIFFERENCE BETWEEN A WEB BROWSER AND A SEARCH ENGINE:
+    -------------------------------------------------------
+    A WEB BROWSER (e.g., Google Chrome, Firefox, Safari, Edge) is a software
+    application installed on your computer or phone that allows you to access,
+    view, and interact with websites on the internet. It reads HTML, CSS, and
+    JavaScript and displays them as web pages.
+
+    A SEARCH ENGINE (e.g., Google, Bing, Yahoo) is a special WEBSITE that you
+    visit using a web browser. It indexes billions of web pages and lets you
+    search for information by typing keywords. The search engine returns a list
+    of links to relevant websites.
+
+    In short: the browser is the TOOL you use to explore the internet;
+    the search engine is a WEBSITE you use to FIND things on the internet.
+  -->
+
+  <style>
+    /* ── Reset & Base ── */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; font-size: 16px; color: #222; background: #f9f9f9; }
+    a { color: #1a7a3c; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Header ── */
+    header { background: #1a7a3c; color: #fff; padding: 20px 40px; display: flex; align-items: center; justify-content: space-between; }
+    header h1 { font-size: 1.6rem; }
+    header p { font-size: 0.9rem; opacity: 0.85; }
+
+    /* ── Navigation ── */
+    nav { background: #145c2e; }
+    nav ul { list-style: none; display: flex; padding: 0 40px; }
+    nav ul li a { display: block; padding: 14px 20px; color: #fff; font-weight: bold; font-size: 0.95rem; }
+    nav ul li a:hover, nav ul li a.active { background: #0f4422; text-decoration: none; }
+
+    /* ── Layout wrapper ── */
+    .page-wrapper { display: flex; max-width: 1100px; margin: 30px auto; padding: 0 20px; gap: 30px; }
+    main { flex: 1; }
+    aside { width: 260px; flex-shrink: 0; }
+
+    /* ── Sections ── */
+    section { background: #fff; border-radius: 6px; padding: 28px; margin-bottom: 24px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    section h2 { color: #1a7a3c; margin-bottom: 14px; font-size: 1.25rem; border-bottom: 2px solid #d4edda; padding-bottom: 8px; }
+    section p { line-height: 1.7; margin-bottom: 10px; }
+
+    /* ── Lists ── */
+    ul.services-list, ol.benefits-list { padding-left: 22px; line-height: 2; }
+    ul.services-list li { list-style: disc; }
+    ol.benefits-list li { list-style: decimal; }
+
+    /* ── Table ── */
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th { background: #1a7a3c; color: #fff; padding: 10px 14px; text-align: left; }
+    td { padding: 10px 14px; border-bottom: 1px solid #e0e0e0; }
+    tr:nth-child(even) td { background: #f4faf5; }
+
+    /* ── Form ── */
+    form { display: flex; flex-direction: column; gap: 12px; }
+    label { font-weight: bold; font-size: 0.9rem; color: #333; }
+    input[type="text"], input[type="email"], select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 0.95rem; }
+    button[type="submit"] { background: #1a7a3c; color: #fff; border: none; padding: 12px 24px; border-radius: 4px; font-size: 1rem; cursor: pointer; align-self: flex-start; }
+    button[type="submit"]:hover { background: #145c2e; }
+
+    /* ── Aside ── */
+    aside .widget { background: #fff; border-radius: 6px; padding: 20px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    aside .widget h3 { color: #1a7a3c; margin-bottom: 12px; font-size: 1rem; border-bottom: 2px solid #d4edda; padding-bottom: 6px; }
+    aside .widget ul { padding-left: 18px; line-height: 2; }
+    aside .widget ul li { list-style: disc; font-size: 0.9rem; }
+    aside .widget p { font-size: 0.88rem; line-height: 1.6; color: #555; }
+
+    /* ── Footer ── */
+    footer { background: #1a7a3c; color: #fff; text-align: center; padding: 24px 40px; margin-top: 40px; font-size: 0.9rem; }
+    footer .social-links { margin-top: 10px; }
+    footer .social-links a { color: #c8f0d4; margin: 0 10px; font-weight: bold; }
+    footer .social-links a:hover { color: #fff; }
+
+    /* ── Hero Image ── */
+    .hero-img { width: 100%; border-radius: 6px; margin-bottom: 16px; display: block; }
+  </style>
+</head>
+<body>
+
+  <!-- ══ HEADER: Company branding ══ -->
+  <header>
+    <div>
+      <h1>☀ Ejo Heza Ltd.</h1>
+      <p>Solar Energy Solutions – Kigali, Rwanda</p>
+    </div>
+    <div style="text-align:right; font-size:0.9rem;">
+      <p>📞 +250 788 123 456</p>
+      <p>✉ info@ejoheza.rw</p>
+    </div>
+  </header>
+
+  <!-- ══ NAVIGATION: Links to all four pages ══ -->
+  <nav>
+    <ul>
+      <li><a href="index.html" class="active" title="Current page: Home">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══ MAIN CONTENT + SIDEBAR WRAPPER ══ -->
+  <div class="page-wrapper">
+
+    <!-- ══ MAIN: Primary page content ══ -->
+    <main>
+
+      <!-- ── Hero Image Section ── -->
+      <section id="hero">
+        <h2>Welcome to Ejo Heza Ltd.</h2>
+        <img
+          class="hero-img"
+          src="images/solar-hero.jpg"
+          alt="Solar panels installed on a rooftop in Rwanda under a clear sky"
+          width="740"
+          height="320"
+        >
+        <!-- Company introduction paragraph (50+ words) -->
+        <p>
+          Ejo Heza Ltd. is a Kigali-based renewable energy company that has been transforming
+          how Rwandan homes and businesses access electricity since 2020. We specialise in the
+          design, installation, and maintenance of high-quality solar panel systems tailored to
+          the unique needs of our clients. Our certified engineers serve both residential and
+          commercial customers across all provinces of Rwanda, delivering clean, affordable, and
+          reliable solar energy solutions that reduce electricity bills and protect the environment.
+        </p>
+        <p>
+          Our name, <em>Ejo Heza</em>, means <strong>"a better tomorrow"</strong> in Kinyarwanda —
+          and that is exactly what we work towards every single day. Whether you are looking to
+          power a single household or an entire factory, Ejo Heza Ltd. has the expertise and the
+          commitment to deliver results.
+        </p>
+
+        <!-- External link to renewable energy organisation — opens in new tab -->
+        <p style="margin-top:12px;">
+          Learn more about Rwanda's energy sector:
+          <a href="https://www.rura.rw" target="_blank" rel="noopener noreferrer">
+            Rwanda Utilities Regulatory Authority (RURA) ↗
+          </a>
+        </p>
+      </section>
+
+      <!-- ── Services Overview Section ── -->
+      <section id="services-overview">
+        <h2>Our Services</h2>
+        <p>We offer a wide range of solar energy services to meet your needs:</p>
+        <!-- Unordered list of at least 3 services -->
+        <ul class="services-list">
+          <li>Solar Panel Installation (residential &amp; commercial)</li>
+          <li>Solar System Maintenance &amp; Repair</li>
+          <li>Energy Auditing &amp; Consulting</li>
+          <li>Battery Storage System Installation</li>
+          <li>Solar Water Heating Systems</li>
+        </ul>
+      </section>
+
+      <!-- ── Why Solar Energy Section ── -->
+      <section id="why-solar">
+        <h2>Why Choose Solar Energy?</h2>
+        <p>There are many compelling reasons to switch to solar power:</p>
+        <!-- Ordered list of 4 reasons -->
+        <ol class="benefits-list">
+          <li><strong>Reduced Electricity Bills:</strong> Solar energy significantly lowers monthly electricity costs by generating free power from sunlight.</li>
+          <li><strong>Environmentally Friendly:</strong> Solar panels produce zero greenhouse gas emissions, helping to fight climate change.</li>
+          <li><strong>Energy Independence:</strong> Generate your own electricity and reduce dependence on the national grid.</li>
+          <li><strong>Long-Term Investment:</strong> Solar panels have a lifespan of 25+ years and offer an excellent return on investment over time.</li>
+        </ol>
+      </section>
+
+      <!-- ── Solar Packages Table Section ── -->
+      <section id="packages">
+        <h2>Solar Panel Packages</h2>
+        <p>Choose the package that best fits your energy needs and budget:</p>
+        <!-- Table comparing 3 solar packages -->
+        <table>
+          <thead>
+            <tr>
+              <th>Package Name</th>
+              <th>Capacity (kW)</th>
+              <th>Price (RWF)</th>
+              <th>Warranty (Years)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Starter Home</td>
+              <td>1.5 kW</td>
+              <td>1,200,000</td>
+              <td>10</td>
+            </tr>
+            <tr>
+              <td>Family Power</td>
+              <td>3.0 kW</td>
+              <td>2,800,000</td>
+              <td>15</td>
+            </tr>
+            <tr>
+              <td>Business Pro</td>
+              <td>10.0 kW</td>
+              <td>8,500,000</td>
+              <td>25</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ── Quote Request Form Section ── -->
+      <section id="quote-form">
+        <h2>Request a Free Quote</h2>
+        <p>Fill in your details below and our team will get back to you within 24 hours.</p>
+        <!-- Form for quote request -->
+        <form action="#" method="post">
+          <!-- Full Name input -->
+          <label for="full-name">Full Name:</label>
+          <input type="text" id="full-name" name="full_name" placeholder="Enter your full name" required>
+
+          <!-- Email input -->
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+          <!-- Service type dropdown -->
+          <label for="service-type">Service Type:</label>
+          <select id="service-type" name="service_type">
+            <option value="">-- Select a service --</option>
+            <option value="installation">Solar Panel Installation</option>
+            <option value="maintenance">Maintenance &amp; Repair</option>
+            <option value="consulting">Energy Consulting</option>
+            <option value="battery">Battery Storage</option>
+            <option value="water-heating">Solar Water Heating</option>
+          </select>
+
+          <!-- Submit button -->
+          <button type="submit">Submit Quote Request</button>
+        </form>
+      </section>
+
+    </main><!-- end main -->
+
+    <!-- ══ ASIDE: Sidebar with Quick Links and Latest News ══ -->
+    <aside>
+
+      <!-- Quick Links widget -->
+      <div class="widget" id="quick-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="about.html">About Ejo Heza</a></li>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="contact.html">Get in Touch</a></li>
+          <li><a href="#packages">View Packages</a></li>
+          <li><a href="#quote-form">Request a Quote</a></li>
+        </ul>
+      </div>
+
+      <!-- Latest News widget -->
+      <div class="widget" id="latest-news">
+        <h3>Latest News</h3>
+        <p><strong>March 2025:</strong> Ejo Heza completes installation of a 50 kW solar system for a school in Musanze district.</p>
+        <p style="margin-top:10px;"><strong>January 2025:</strong> We are now certified partners with the Rwanda Energy Group (REG).</p>
+        <p style="margin-top:10px;"><strong>December 2024:</strong> Ejo Heza wins the Green Business Award at the Rwanda Innovation Summit.</p>
+      </div>
+
+      <!-- Did You Know widget -->
+      <div class="widget">
+        <h3>Did You Know?</h3>
+        <p>Rwanda receives an average of <strong>5.5 peak sun hours</strong> per day — making it one of the best countries in Africa for solar energy generation.</p>
+      </div>
+
+    </aside><!-- end aside -->
+
+  </div><!-- end page-wrapper -->
+
+  <!-- ══ FOOTER: Copyright, company info, social links ══ -->
+  <footer>
+    <p>&copy; 2025 Ejo Heza Ltd. All rights reserved. | KG 17 Ave, Kigali, Rwanda</p>
+    <div class="social-links">
+      <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.twitter.com" target="_blank" rel="noopener">Twitter / X</a>
+      <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </footer>
+
+</body>
+</html>
